@@ -22,7 +22,7 @@ Pratibimb means *reflection* in Sanskrit and Hindi. During a focus session, it a
 
 Choose a session length on **Home**. If a notification can wait, Pratibimb keeps it in the **Held Tray**. Release it early, mark it as important, or review the digest at your next break.
 
-[Try the app](#try-the-app) · [How it learns](#how-it-learns) · [Decision example](#a-decision-in-numbers) · [Evaluation](#evaluation) · [Developer setup](#developer-setup)
+[Try the app](#try-the-app) · [How it learns](#how-it-learns) · [Decision example](#a-decision-in-numbers) · [Evaluation](#evaluation) · [Developer setup](#developer-setup) · [Team](#team)
 
 ## Pull ≠ Worth
 
@@ -222,6 +222,6 @@ uv run --env-file .env python -m agents.redteam_agent
 
 ## Team
 
-Built for CASCADE ’26 at IIIT Nagpur by **Amogh, Satvik Rastogi, Safal Gupta and Chandra Shekhar Singhal**. Development included assistance from Claude.
+Built for CASCADE ’26 at IIIT Nagpur by **Amogh, Satvik Rastogi, Safal Gupta and [Chandra Shekhar Singhal](https://github.com/CSS270208)**. Development included assistance from Claude.
 
 Feedback is especially welcome on how to measure the cost of returning to a task, how to recognize important messages from unfamiliar senders and how to evaluate the twin with consenting users.
