@@ -196,7 +196,7 @@ uv run python -m agents.redteam_runner --out /tmp/pratibimb-redteam.md
 
 Run `uv run ruff check .` and `uv run ruff format --check .` for lint and formatting. The [Android vector test](app/app/src/test/java/com/pratibimb/twin/TwinEngineVectorTest.kt) compares the Kotlin port with [shared test vectors](contracts/test_vectors.json). With Android SDK 35 configured, run `cd app && sh gradlew testDebugUnitTest`.
 
-### Optional laptop tools
+### Optional Laptop tools
 
 - **Parameter API** — Run `uv run uvicorn server.main:app --port 8000`. Try `GET /health` or `GET /params/student_coder`. The current phone build loads bundled assets.
 - **Dashboard** — Run `uv run --with streamlit --with pillow streamlit run dashboard/app.py`. The locked environment omits these packages and Matplotlib, which the plotting scripts require.
